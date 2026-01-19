@@ -66,7 +66,7 @@ Aplikácia bude dostupná na `http://localhost:5173` (predvolený port Vite).
 ## 🧪 Ďalšie info:
 
 * FE bolo pre mňa celkom výzva nakoľko som BE developer, no skúsil som sa s tým popasovať, aby som ukázal, že som ochotný skúsiť nové veci
-* Taktiež som FE service robil ako celok v rámci jedného dňa a teda som to priebežne necommitoval (nakoľko som to v zadaní prehliadol - moja chyba). S GIT-om ale skúsenosti mám, využívam ho priamo v práci.
+* Taktiež som FE service robil ako celok v rámci jedného dňa (druhý deň na zadanie) a teda som to priebežne necommitoval (nakoľko som to v zadaní prehliadol - moja chyba). Zároveň som zadanie dával do GIT v posledný deň spoločne s BE. S GIT-om ale skúsenosti mám, využívam ho priamo v práci.
 * Pridal som do zadania vytváranie záznamov, aby sa mi to ľahšie testovalo a aby sa zjednodušilo debuggovanie (Create Btn vpravo hore). Rovnako sa tým otestovala ďalšia časť BE.
 
 ---
