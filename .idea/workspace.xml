@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e3eee433-d60d-4460-b7db-96a3804c6216" name="Changes" comment="add announcement creation and editing functionality with API integration">
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env.local" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/server-announcements-fe.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/api/announcements.api.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/api/announcements.types.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/api/http.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/App.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/app/router.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/components/CategoryMultiSelect.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/hooks/useAnnouncementById.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/hooks/useAnnouncementDefinitions.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/hooks/useAnnouncements.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/hooks/useCreateAnnouncement.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/hooks/useDebouncedValue.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/hooks/useUpdateAnnouncement.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/pages/AnnouncementCreatePage.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/pages/AnnouncementEditPage.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/features/announcements/pages/AnnouncementsListPage.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/styles/global.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vite-env.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.node.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vite.config.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="package.json" />
+        <option value="HTML File" />
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="38Qja0hsyREv3B82jsn8QAHgcqm" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "editor.preferences.completion",
+    "ts.external.directory.path": "/Users/adam/Documents/simplicity_zadanie/server-announcements-fe/node_modules/typescript/lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e3eee433-d60d-4460-b7db-96a3804c6216" name="Changes" comment="" />
+      <created>1768738751179</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1768738751179</updated>
+      <workItem from="1768738752470" duration="20364000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add announcement creation and editing functionality with API integration" />
+    <option name="LAST_COMMIT_MESSAGE" value="add announcement creation and editing functionality with API integration" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
